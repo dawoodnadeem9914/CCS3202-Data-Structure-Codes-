@@ -1,0 +1,8 @@
+Adobe Photoshop	7.0	46	580.00
+Visual J++ Professional	6.0	19	100.00
+Visual J++ Standard	6.0	27	40.00
+d	1	0	777.00
+f	1	0	888.00
+E	1	0	11.00
+w	2	0	22.00
+C++	7.0	14	345.00
